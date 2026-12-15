@@ -10,7 +10,7 @@ Universitas Muhammadiyah Sukabumi (UMMI)
 - **NIM**: 2330511082
 - **Kelas**: TI-7B
 - **SEED**: 1986
-- **Repository GitHub**: https://github.com/[username]/simuteh-2330511082
+- **Repository GitHub**: https://github.com/mfmd1086-beep/SIMUTEH-2330511082.git
 - **Tag Versi Terakhir**: `v0.3-morfologi`
 - **Daftar Tag Rilis**:
   - `v0.1-praproses` (Pertemuan 1–4)
